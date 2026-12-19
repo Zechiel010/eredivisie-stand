@@ -75,12 +75,12 @@
             "tla": "HEE",
             "crest": "https://crests.football-data.org/673.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 10,
-          "draw": 3,
+          "draw": 4,
           "lost": 3,
-          "points": 33,
+          "points": 34,
           "goalsFor": 34,
           "goalsAgainst": 19,
           "goalDifference": 15
@@ -154,12 +154,12 @@
           "playedGames": 17,
           "form": null,
           "won": 6,
-          "draw": 7,
-          "lost": 4,
-          "points": 25,
+          "draw": 6,
+          "lost": 5,
+          "points": 24,
           "goalsFor": 23,
-          "goalsAgainst": 24,
-          "goalDifference": -1
+          "goalsAgainst": 25,
+          "goalDifference": -2
         },
         {
           "position": 8,
@@ -265,12 +265,12 @@
             "tla": "UTR",
             "crest": "https://crests.football-data.org/676.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 5,
-          "draw": 3,
+          "draw": 4,
           "lost": 8,
-          "points": 18,
+          "points": 19,
           "goalsFor": 28,
           "goalsAgainst": 44,
           "goalDifference": -16
@@ -297,6 +297,25 @@
         {
           "position": 15,
           "team": {
+            "id": 6806,
+            "name": "Sparta Rotterdam",
+            "shortName": "Sparta",
+            "tla": "SPA",
+            "crest": "https://crests.football-data.org/6806.png"
+          },
+          "playedGames": 16,
+          "form": null,
+          "won": 4,
+          "draw": 4,
+          "lost": 8,
+          "points": 16,
+          "goalsFor": 26,
+          "goalsAgainst": 40,
+          "goalDifference": -14
+        },
+        {
+          "position": 16,
+          "team": {
             "id": 1912,
             "name": "Telstar 1963",
             "shortName": "Telstar",
@@ -312,25 +331,6 @@
           "goalsFor": 23,
           "goalsAgainst": 34,
           "goalDifference": -11
-        },
-        {
-          "position": 16,
-          "team": {
-            "id": 6806,
-            "name": "Sparta Rotterdam",
-            "shortName": "Sparta",
-            "tla": "SPA",
-            "crest": "https://crests.football-data.org/6806.png"
-          },
-          "playedGames": 16,
-          "form": null,
-          "won": 3,
-          "draw": 5,
-          "lost": 8,
-          "points": 14,
-          "goalsFor": 25,
-          "goalsAgainst": 40,
-          "goalDifference": -15
         },
         {
           "position": 17,
@@ -373,5 +373,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T19:11:39Z"
+  "updatedAt": "2026-12-19T22:04:36Z"
 }
