@@ -113,15 +113,15 @@
             "tla": "AZ",
             "crest": "https://crests.football-data.org/682.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
-          "won": 8,
+          "won": 9,
           "draw": 3,
           "lost": 5,
-          "points": 27,
-          "goalsFor": 31,
-          "goalsAgainst": 21,
-          "goalDifference": 10
+          "points": 30,
+          "goalsFor": 34,
+          "goalsAgainst": 22,
+          "goalDifference": 12
         },
         {
           "position": 6,
@@ -151,14 +151,14 @@
             "tla": "SIT",
             "crest": "https://crests.football-data.org/1920.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 6,
-          "draw": 6,
+          "draw": 7,
           "lost": 4,
-          "points": 24,
-          "goalsFor": 22,
-          "goalsAgainst": 23,
+          "points": 25,
+          "goalsFor": 23,
+          "goalsAgainst": 24,
           "goalDifference": -1
         },
         {
@@ -202,25 +202,6 @@
         {
           "position": 10,
           "team": {
-            "id": 670,
-            "name": "SBV Excelsior",
-            "shortName": "Excelsior",
-            "tla": "EXC",
-            "crest": "https://crests.football-data.org/670.png"
-          },
-          "playedGames": 15,
-          "form": null,
-          "won": 6,
-          "draw": 2,
-          "lost": 7,
-          "points": 20,
-          "goalsFor": 22,
-          "goalsAgainst": 31,
-          "goalDifference": -9
-        },
-        {
-          "position": 11,
-          "team": {
             "id": 718,
             "name": "Go Ahead Eagles",
             "shortName": "Go Ahead",
@@ -236,6 +217,25 @@
           "goalsFor": 27,
           "goalsAgainst": 37,
           "goalDifference": -10
+        },
+        {
+          "position": 11,
+          "team": {
+            "id": 670,
+            "name": "SBV Excelsior",
+            "shortName": "Excelsior",
+            "tla": "EXC",
+            "crest": "https://crests.football-data.org/670.png"
+          },
+          "playedGames": 16,
+          "form": null,
+          "won": 6,
+          "draw": 2,
+          "lost": 8,
+          "points": 20,
+          "goalsFor": 23,
+          "goalsAgainst": 34,
+          "goalDifference": -11
         },
         {
           "position": 12,
@@ -322,14 +322,14 @@
             "tla": "SPA",
             "crest": "https://crests.football-data.org/6806.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 3,
-          "draw": 4,
+          "draw": 5,
           "lost": 8,
-          "points": 13,
-          "goalsFor": 24,
-          "goalsAgainst": 39,
+          "points": 14,
+          "goalsFor": 25,
+          "goalsAgainst": 40,
           "goalDifference": -15
         },
         {
@@ -373,5 +373,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T15:23:49Z"
+  "updatedAt": "2026-12-19T19:11:39Z"
 }
