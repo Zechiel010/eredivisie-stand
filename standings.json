@@ -39,13 +39,13 @@
           },
           "playedGames": 17,
           "form": null,
-          "won": 12,
-          "draw": 3,
+          "won": 13,
+          "draw": 2,
           "lost": 2,
-          "points": 39,
-          "goalsFor": 54,
+          "points": 41,
+          "goalsFor": 55,
           "goalsAgainst": 18,
-          "goalDifference": 36
+          "goalDifference": 37
         },
         {
           "position": 2,
@@ -287,12 +287,12 @@
           "playedGames": 17,
           "form": null,
           "won": 4,
-          "draw": 6,
-          "lost": 7,
-          "points": 18,
+          "draw": 5,
+          "lost": 8,
+          "points": 17,
           "goalsFor": 17,
-          "goalsAgainst": 28,
-          "goalDifference": -11
+          "goalsAgainst": 29,
+          "goalDifference": -12
         },
         {
           "position": 15,
@@ -373,5 +373,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-20T20:06:11Z"
+  "updatedAt": "2026-12-20T23:28:18Z"
 }
