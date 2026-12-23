@@ -19,7 +19,7 @@
     "id": 2493,
     "startDate": "2026-08-07",
     "endDate": "2027-05-23",
-    "currentMatchday": 17,
+    "currentMatchday": 18,
     "winner": null
   },
   "standings": [
@@ -373,5 +373,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T06:48:33Z"
+  "updatedAt": "2026-12-23T14:30:10Z"
 }
